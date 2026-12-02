@@ -8,6 +8,13 @@
       "when": 1789764095919,
       "tag": "0000_restrict_training_materials_select_to_published",
       "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "7",
+      "when": 1796252648889,
+      "tag": "0001_tighten_public_rls_policies",
+      "breakpoints": true
     }
   ]
 }
